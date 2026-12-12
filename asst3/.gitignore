@@ -1,0 +1,5 @@
+build/
+*.o
+*~
+code/wireroute
+handin.tar

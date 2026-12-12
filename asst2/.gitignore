@@ -1,0 +1,10 @@
+build/
+objs/
+*.o
+*.ppm
+logs/
+*~
+saxpy/cudaSaxpy
+scan/cudaScan
+render/render
+handin.tgz
