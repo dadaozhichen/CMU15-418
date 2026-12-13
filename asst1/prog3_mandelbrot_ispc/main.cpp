@@ -82,7 +82,7 @@ int main(int argc, char** argv) {
     float y0 = -1;
     float y1 = 1;
 
-    bool useTasks = false;
+    bool useTasks = true;
 
     // Support VIEWCNT views
     float scaleValues[VIEWCNT+1] = { 1.0f, 1.0f, 0.015f, 0.02f, 0.02f, 0.02f,  0.002f };
