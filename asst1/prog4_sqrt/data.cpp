@@ -14,7 +14,7 @@ void initGood(float *values, int N) {
     for (int i=0; i<N; i++)
     {
         // Todo: Choose values
-        values[i] = 1.0f;
+        values[i] = 0.06f + 0.03f * static_cast<float>(rand()) / RAND_MAX;
     }
 }
 
@@ -23,7 +23,13 @@ void initBad(float *values, int N) {
     for (int i=0; i<N; i++)
     {
         // Todo: Choose values
-        values[i] = 1.0f;
+        if(i%8 == 1)
+        {
+            values[i] = 2.990f + 0.003f * static_cast<float>(rand()) / RAND_MAX; 
+        }
+        else{
+            values[i] = 1.0f;
+        }
     }
 }
 
